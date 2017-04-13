@@ -1,0 +1,1 @@
+La sécurité informatique est une discipline qui se veut de protéger l'intégrité et la confidentialité des informations stockées dans un système informatique. Quoi qu'il en soit, il n'existe aucune technique capable d'assurer l'inviolabilité d'un système
